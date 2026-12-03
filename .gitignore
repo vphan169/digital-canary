@@ -1,0 +1,19 @@
+# build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+tests/test_lite
+tests/test_full
+# IDE / OS
+.metadata/
+.settings/
+*.launch
+.DS_Store
+Thumbs.db
